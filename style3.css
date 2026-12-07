@@ -1,0 +1,136 @@
+@media(max-width:767px){
+
+    main img{
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: contain;
+}
+ 
+    .image-container{
+    background-image: url(Assets/tread.jpg);
+    background-size:33%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr 1fr ;
+    gap: 30px;
+    margin-top: 5%;
+    margin-bottom: 5%;
+    
+    padding-bottom: 5%;
+    padding-right: 3%;
+    padding-left: 3%;
+    border-radius: 8px;
+
+    height: 100vh;
+}
+
+.text1{ /*zoom in*/
+    font-family: "VT323";
+    color:aliceblue;
+    background-color:rgb(78, 78, 78);
+    background-size: 100%;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 3rem;
+    border-radius: 8px;
+    padding: 20px;
+    margin-top: 3%;
+    margin-bottom: 3%;
+    grid-column-start: 1;
+    grid-column-end: 2;  
+    grid-row-start: 1;
+    grid-row-end: 2;  
+}
+
+.text2{ /*zoom out*/
+    font-family: "VT323";
+    color:aliceblue;
+    background-color:rgb(78, 78, 78);
+    background-size: 100%;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 3rem;
+    border-radius: 8px;
+    
+    margin-top: 3%;
+    margin-bottom: 3%;
+    grid-column-start: 2;
+    grid-column-end: 3;  
+    grid-row-start: 1;
+    grid-row-end: 2;  
+    
+    
+
+}
+
+.im3{   /* video*/
+  grid-column-start: 1;
+  grid-column-end: 3;  
+  grid-row-start: 2;
+  grid-row-end: 3; 
+  
+}
+
+.im2{  /* front camera*/
+  grid-column-start: 1;
+  grid-column-end: 3;  
+  grid-row-start: 3;
+  grid-row-end: 4;  
+}
+
+.im3 img{
+  object-position: center;
+  object-fit: contain;  
+  height: 100%;
+}
+
+.im2 img{
+  object-position: center;
+  object-fit: contain;
+}
+
+
+
+
+#rec{ 
+grid-column-start: 1;
+grid-column-end: 2;
+grid-row-start: 4;
+grid-row-end: 5;
+}
+
+
+
+.text3{ /*EXIT*/
+    font-family: "VT323";
+    color:aliceblue;
+    background-color:rgb(78, 78, 78);
+    /* background-size: 100%; */
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 3rem;
+    border-radius: 8px;
+    padding: 20px;
+    margin-top: 3%;
+    margin-bottom: 3%;
+    grid-column-start: 2;
+    grid-column-end: 3;  
+    grid-row-start: 4;
+    grid-row-end: 5;  
+
+}
+
+footer{
+    margin-top: 10%;
+}
+
+
+
+}
