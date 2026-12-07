@@ -1,0 +1,80 @@
+body{
+  background-image: url(Assets/PrisonGood2.png);
+  background-size: cover;
+}
+
+.punch-card{
+    margin-top: vh;
+    background-color: aliceblue;
+    color: black;
+    text-align: center;
+    background-size: cover;
+    width: fit-content;
+    margin-left: 41%;
+    font-size: 2vh;
+    padding-bottom: 05%;
+}
+
+main img{
+    width: 30%;
+    height: 30%;
+    object-fit: cover;
+    object-position: center;
+    margin-left: 33%;
+    margin-bottom: 3vh;
+}
+
+/* ======================================
+   CSS animation “my-animation” — made with Studio CSS
+   How to use:
+   1. Paste this block into the page's style sheet.
+   2. Add class="animated" to the element to animate.
+   CSS only: no dependency, no JavaScript.
+   ====================================== */
+
+/* 1) THE KEYFRAMES
+   Each stop (in %) describes the element's state at that moment of the cycle;
+   the browser works out every in-between state by itself. */
+@keyframes my-animation {
+  /* 0% — starting state */
+  0% {
+    /* shifts 219px down */
+    transform: translateY(219px);
+    /* opacity 0: invisible */
+    opacity: 0;
+  }
+  /* 100% — end state */
+  100% {
+    /* original vertical position */
+    transform: translateY(0px);
+    /* opacity 1: fully opaque */
+    opacity: 1;
+  }
+}
+
+/* 2) THE RULE THAT APPLIES THE ANIMATION
+   Trigger — automatic: the animation starts by itself as soon as the element is displayed. */
+.animated {
+  /* links the element to the @keyframes block “my-animation” defined above */
+  animation-name: my-animation;
+  /* one full cycle lasts 3.1s */
+  animation-duration: 3.1s;
+  /* pace between two keyframes: custom Bézier curve, control points (x1, y1) and (x2, y2) */
+  animation-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
+  /* plays 1 time(s) then stops */
+  animation-iteration-count: 1;
+  /* applies the first keyframe during the delay and keeps the last one after the end */
+  animation-fill-mode: both;
+}
+
+/* 3) ACCESSIBILITY
+   If the person has asked their system to reduce motion,
+   the animation is removed. */
+@media (prefers-reduced-motion: reduce) {
+  .animated {
+    animation: none;
+  }
+}
+
+
+
